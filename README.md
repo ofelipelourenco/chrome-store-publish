@@ -24,7 +24,7 @@ This skill guides Claude through a **7-phase workflow** that takes any Chrome ex
 Clone this repo into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/felipelourenco/chrome-store-publish.git ~/.claude/skills/chrome-store-publish
+git clone https://github.com/ofelipelourenco/chrome-store-publish.git ~/.claude/skills/chrome-store-publish
 ```
 
 Or copy manually:
